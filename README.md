@@ -25,8 +25,7 @@ Herramientas y Tecnologías
 • Sistema Operativo y Automatización: Amazon Linux 2023, Bash Scripting, AWS CLI.
 
 
-1. Política de mínimo privilegio (AWS IAM)
-
+![1. Política de mínimo privilegio (AWS IAM)](docs/01-Politica-EC2-Backup-S3.png)
 
 2. Instancia EC2 y volumen EBS adjunto
 
