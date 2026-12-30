@@ -24,13 +24,17 @@ Herramientas y Tecnologías
 • Seguridad y Permisos: AWS IAM (Roles y Políticas de mínimo privilegio).
 • Sistema Operativo y Automatización: Amazon Linux 2023, Bash Scripting, AWS CLI.
 
-
+### 1. Política de mínimo privilegio (AWS IAM)
 ![1. Política de mínimo privilegio (AWS IAM)](docs/01-Politica-EC2-Backup-S3.png)
 
+### 2. Instancia EC2 y volumen EBS adjunto
 ![2. Instancia EC2 y volumen EBS adjunto](docs/02-EC2-EBS-S3.png)
 
+### 3. Montaje en Linux y ejecución de respaldo
 ![3. Montaje en Linux y ejecución de respaldo](docs/03-Linux-Mount-Sync.png)
 
+### 4. Ejecución de respaldo hacia S3
 ![4. Ejecución de respaldo hacia S3](docs/04-Linux-Mount-Sync-2.png)
 
+### 5. Archivo respaldado en Amazon S3
 ![5. Archivo respaldado en Amazon S3](docs/05-S3-Backup-Result.png)
