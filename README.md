@@ -27,10 +27,10 @@ Herramientas y Tecnologías
 
 ![1. Política de mínimo privilegio (AWS IAM)](docs/01-Politica-EC2-Backup-S3.png)
 
-2. Instancia EC2 y volumen EBS adjunto
+![2. Instancia EC2 y volumen EBS adjunto](docs/02-EC2-EBS-S3.png)
 
+![3. Montaje en Linux y ejecución de respaldo](docs/03-Linux-Mount-Sync.png)
 
-3. Montaje en Linux y ejecución de respaldo
+![4. Ejecución de respaldo hacia S3](docs/04-Linux-Mount-Sync-2.png)
 
-
-4. Archivo respaldado en Amazon S3
+![5. Archivo respaldado en Amazon S3](docs/05-S3-Backup-Result.png)
